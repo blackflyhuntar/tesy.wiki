@@ -1,2 +1,1 @@
-Welcome to the tesy wiki!
-><Img src=x onerror:alert()>
+><img src=x>
